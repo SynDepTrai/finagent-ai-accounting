@@ -16,8 +16,8 @@ Hệ thống tự động hoá nghiệp vụ kế toán đầu vào/đầu ra th
 
 ### 1. Tải mã nguồn & cài thư viện
 ```bash
-git clone <url-repo-cua-ban>
-cd <ten-thu-muc-repo>
+git clone https://github.com/SynDepTrai/finagent-ai-accounting.git
+cd finagent-ai-accounting
 python -m venv .venv
 ```
 
